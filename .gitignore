@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+venv/
+.env/
+
+# Model files
+models/*.gguf
+
+# Personal notes and system health reports
+notes/
+system_health_*.txt
+system_status_report.pdf
+
+# Backup and workflow files
+workflows/
+
+# Ignore memory and conversation data
+data/memory.json
+stark_conversations.db
+stark_memory.db

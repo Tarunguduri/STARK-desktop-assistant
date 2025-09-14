@@ -1,0 +1,75 @@
+# -------------------------
+# Core LLM Inference
+# -------------------------
+transformers>=4.44.0
+torch>=2.3.0
+accelerate>=0.33.0
+sentencepiece>=0.2.0
+protobuf>=5.27.0
+
+# GGUF / Local Models
+ctransformers>=0.2.27
+llama-cpp-python>=0.2.78
+
+# -------------------------
+# Voice Input / Output
+# -------------------------
+speechrecognition>=3.10.4
+pyaudio>=0.2.14         # Windows users may need precompiled wheels
+gTTS>=2.5.1
+pyttsx3>=2.90
+
+# -------------------------
+# NLP & Utilities
+# -------------------------
+nltk>=3.9.1
+spacy>=3.7.4
+scikit-learn>=1.5.0
+
+# -------------------------
+# Desktop Automation
+# -------------------------
+pyautogui>=0.9.54
+keyboard>=0.13.5
+mouse>=0.7.1
+psutil>=6.0.0
+pyperclip>=1.9.0
+
+# -------------------------
+# Web & APIs
+# -------------------------
+requests>=2.32.0
+flask>=3.0.3
+fastapi>=0.111.0
+uvicorn>=0.30.0
+websockets>=12.0
+beautifulsoup4>=4.12.3
+
+# -------------------------
+# Data & Persistence
+# -------------------------
+pandas>=2.2.2
+numpy>=1.26.4
+sqlalchemy>=2.0.30
+tinydb>=4.8.0
+pymongo>=4.7.2
+
+# -------------------------
+# Config & Logging
+# -------------------------
+python-dotenv>=1.0.1
+loguru>=0.7.2
+
+# -------------------------
+# UI (Optional Desktop App)
+# -------------------------
+pyqt5>=5.15.11
+tkinterweb>=3.22.5
+gradio>=4.36.0
+streamlit>=1.36.0
+
+# -------------------------
+# Production & Packaging
+# -------------------------
+pyinstaller>=6.9.0
+ 
